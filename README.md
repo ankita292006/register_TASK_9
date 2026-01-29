@@ -76,8 +76,8 @@ task9-final-wow/
 1. Download or clone the repository
 2. Open `index.html` in any modern web browser
 3. Fill the form and observe real-time validation and animations
-4. live link : 
-_No additional setup required._
+4. live link :  https://ankita292006.github.io/register_TASK_9/
+
 
 ---
 
