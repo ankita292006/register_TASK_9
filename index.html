@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Final WOW Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Theme Toggle -->
+<div class="theme-toggle">🌙</div>
+
+<!-- Background -->
+<div class="blob b1"></div>
+<div class="blob b2"></div>
+<div class="blob b3"></div>
+
+<form id="registerForm" novalidate>
+  <h2>Create Account</h2>
+
+  <div class="group">
+    <input id="name" required maxlength="20">
+    <label>Name</label>
+    <small class="counter">0 / 20</small>
+    <small class="error"></small>
+  </div>
+
+  <div class="group">
+    <input id="email">
+    <label>Email</label>
+    <small class="error"></small>
+  </div>
+
+  <div class="group">
+    <input type="password" id="password">
+    <label>Password</label>
+    <span class="toggle">👁</span>
+
+    <ul class="rules">
+      <li id="r1">Min 6 chars</li>
+      <li id="r2">1 Uppercase</li>
+      <li id="r3">1 Number</li>
+    </ul>
+
+    <small class="caps"></small>
+    <small class="error"></small>
+  </div>
+
+  <div class="group">
+    <input type="password" id="confirm">
+    <label>Confirm Password</label>
+    <small class="error"></small>
+  </div>
+
+  <button disabled>Create Account</button>
+  <p class="success"></p>
+</form>
+
+<canvas id="confetti"></canvas>
+
+<script src="script.js"></script>
+</body>
+</html>
